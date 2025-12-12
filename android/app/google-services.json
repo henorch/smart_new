@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "328796399644",
+    "project_id": "smart-news-b7638",
+    "storage_bucket": "smart-news-b7638.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:328796399644:android:9ad1469a37ebe6ca0417d9",
+        "android_client_info": {
+          "package_name": "com.example.smartnews_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7Ucdl9vKCBzmm8bqxck063CqUPanmbc4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
